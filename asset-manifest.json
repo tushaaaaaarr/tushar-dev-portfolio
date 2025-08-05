@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/tushar-dev-portfolio/static/css/main.18b3d1e5.css",
+    "main.js": "/tushar-dev-portfolio/static/js/main.5e7e053b.js",
+    "static/js/453.40a70815.chunk.js": "/tushar-dev-portfolio/static/js/453.40a70815.chunk.js",
+    "static/media/azure.png": "/tushar-dev-portfolio/static/media/azure.5d1a8fab844d3535f56e.png",
+    "index.html": "/tushar-dev-portfolio/index.html",
+    "main.18b3d1e5.css.map": "/tushar-dev-portfolio/static/css/main.18b3d1e5.css.map",
+    "main.5e7e053b.js.map": "/tushar-dev-portfolio/static/js/main.5e7e053b.js.map",
+    "453.40a70815.chunk.js.map": "/tushar-dev-portfolio/static/js/453.40a70815.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.18b3d1e5.css",
+    "static/js/main.5e7e053b.js"
+  ]
+}
